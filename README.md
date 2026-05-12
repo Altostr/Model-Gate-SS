@@ -36,7 +36,7 @@ npm install
 npm run dev
 ```
 
-访问 http://localhost:3000。首个注册用户会自动成为管理员。
+访问 `http://localhost:3000`。首个注册用户会自动成为管理员。
 
 ## Docker 部署
 
@@ -70,7 +70,7 @@ docker run -d `
   model-gate-ss
 ```
 
-启动后访问 http://localhost:3000。
+启动后访问 `http://localhost:3000`。
 
 ## 环境变量
 
@@ -142,7 +142,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. The first registered user becomes the administrator automatically.
+Open `http://localhost:3000`. The first registered user becomes the administrator automatically.
 
 ## Docker Deployment
 
@@ -176,7 +176,7 @@ docker run -d `
   model-gate-ss
 ```
 
-Then open http://localhost:3000.
+Then open `http://localhost:3000`.
 
 ## Environment Variables
 
