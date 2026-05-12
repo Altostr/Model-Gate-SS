@@ -1,0 +1,103 @@
+# Version control and editor state
+.git
+.gitignore
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# Dependency and package-manager caches
+node_modules
+.pnp
+.pnp.*
+.npm
+.pnpm-store
+.yarn
+
+# Build and framework output
+.next
+out
+build
+dist
+coverage
+.cache
+.parcel-cache
+*.tsbuildinfo
+next-env.d.ts
+
+# Local runtime data. The container creates /app/data at runtime.
+data
+data/**
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Environment files and local credentials
+.env
+.env.*
+.env*
+.npmrc
+.yarnrc
+.docker
+.docker/**
+docker-compose*.yml
+compose*.yml
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*credential*
+*credentials*
+*secret*
+*secrets*
+.token
+*.token
+*.token.*
+token.json
+tokens.json
+
+# Logs, reports, and diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dev-server.log
+dev-server.err.log
+report.*.json
+
+# OS and tool noise
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN
+
+# CI/docs files not needed in the application image
+.cnb
+.cnb.yml
+docs
+README.md
+Dockerfile*
+LICENSE
+
+# Backups and local exports
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+*.tgz
+*.tar
+*.tar.gz
+*.zip
